@@ -15,3 +15,4 @@ This URL is an Eclipse **software repository**; you must use it in Eclipse ([see
 [4.39.0/](4.39.0) - contains Eclipse `4.39.0` Platform p2 repository, including `FreeBSD aarch64/x86_64` artifacts  
 [4.40.0/](4.40.0) - contains Eclipse `4.40.0` Platform p2 repository, including `FreeBSD aarch64/x86_64` artifacts  
 [4.41.0/](4.41.0) - contains Eclipse `4.41.0` Platform p2 repository, including `FreeBSD aarch64/x86_64` artifacts  
+[4.42.0/](4.42.0) - contains Eclipse `4.42.0` Platform p2 repository, including `FreeBSD aarch64/x86_64` artifacts  

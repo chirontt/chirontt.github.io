@@ -14,3 +14,4 @@ This URL is an Eclipse **software repository**; you must use it in Eclipse ([see
 [12.4/](12.4) - contains Eclipse CDT `12.4` p2 composite repository, including `FreeBSD aarch64/x86_64` artifacts  
 [12.5/](12.5) - contains Eclipse CDT `12.5` p2 composite repository, including `FreeBSD aarch64/x86_64` artifacts  
 [12.6/](12.6) - contains Eclipse CDT `12.6` p2 composite repository, including `FreeBSD aarch64/x86_64` artifacts  
+[12.7/](12.7) - contains Eclipse CDT `12.7` p2 composite repository, including `FreeBSD aarch64/x86_64` artifacts  
